@@ -1,7 +1,7 @@
-from app import add, greet
+from app import sum_numbers, greet
 
 def test_add():
-    assert add(2, 3) == 5
+    assert sum_numbers(2, 3) == 5
 
 def test_greet():
     assert greet("GitLab") == "Hello, GitLab!"
